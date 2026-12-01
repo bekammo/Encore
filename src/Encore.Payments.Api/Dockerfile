@@ -27,7 +27,7 @@ RUN dotnet publish src/Encore.Payments.Api/Encore.Payments.Api.csproj \
     -warnaserror \
     --output /app
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 
 # curl, for the healthcheck only.
 RUN apt-get update \
