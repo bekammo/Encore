@@ -3,7 +3,7 @@
 # Runs the test suite on Linux. Windows Smart App Control blocks freshly built, unsigned
 # assemblies on the development machine with no exclusion mechanism; a container is not
 # subject to it, and runs the suite the same way on any machine with Docker.
-FROM mcr.microsoft.com/dotnet/sdk:10.0
+FROM mcr.microsoft.com/dotnet/sdk:11.0
 
 WORKDIR /src
 
