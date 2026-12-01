@@ -3,7 +3,7 @@
 # Runs the Payments service on Linux. Deliberately a copy of the Encore.Api image, not a
 # shared base: the two hosts are expected to diverge.
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 
 WORKDIR /src
 
